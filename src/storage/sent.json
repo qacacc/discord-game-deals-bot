@@ -1,22 +1,16 @@
 {
   "sent": [
     {
-      "id": "epic:0623017cf9f341efbe07557f46beb4e8",
-      "title": "Firestone – Idle Clicker Online RPG",
-      "platform": "Epic Games Store",
-      "sentAt": "2026-12-02T13:23:52.599Z"
-    },
-    {
-      "id": "epic:f0a333114190492c84a9decd2bb43875",
-      "title": "Bread and Fred",
-      "platform": "Epic Games Store",
-      "sentAt": "2026-12-02T13:23:53.439Z"
-    },
-    {
-      "id": "epic-upcoming:72bd05148adb4e2cacb8b2efaa4c0297",
+      "id": "epic:72bd05148adb4e2cacb8b2efaa4c0297",
       "title": "Strange Antiquities",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-02T13:23:54.142Z"
+      "sentAt": "2026-12-03T17:39:36.574Z"
+    },
+    {
+      "id": "epic-upcoming:641526672f1141f68b0c0d2ae293e523",
+      "title": "Mystery Game 1 - Holiday Sale 2026",
+      "platform": "Epic Games Store",
+      "sentAt": "2026-12-03T17:39:37.275Z"
     }
   ]
 }
