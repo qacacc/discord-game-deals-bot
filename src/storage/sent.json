@@ -4,13 +4,19 @@
       "id": "epic:72bd05148adb4e2cacb8b2efaa4c0297",
       "title": "Strange Antiquities",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-09T08:39:39.284Z"
+      "sentAt": "2026-12-10T01:58:47.834Z"
     },
     {
       "id": "epic-upcoming:641526672f1141f68b0c0d2ae293e523",
       "title": "Mystery Game 1 - Holiday Sale 2026",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-09T08:39:39.947Z"
+      "sentAt": "2026-12-10T01:58:48.278Z"
+    },
+    {
+      "id": "steam:204450",
+      "title": "Call of Juarez: Gunslinger",
+      "platform": "Steam",
+      "sentAt": "2026-12-10T01:58:48.970Z"
     }
   ]
 }
