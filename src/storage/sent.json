@@ -4,13 +4,25 @@
       "id": "epic:641526672f1141f68b0c0d2ae293e523",
       "title": "Skull and Bones Deluxe Edition",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-16T20:36:42.017Z"
+      "sentAt": "2026-12-17T03:57:16.861Z"
     },
     {
       "id": "epic-upcoming:b5d4165634b946f2a40e5162a7b6288f",
       "title": "Mystery Game 2 - Holiday Sale 2026",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-16T20:36:43.001Z"
+      "sentAt": "2026-12-17T03:57:17.766Z"
+    },
+    {
+      "id": "event:steam-winter-sale-2026",
+      "title": "Steam Winter Sale 2026",
+      "platform": "Steam",
+      "sentAt": "2026-12-17T03:57:18.551Z"
+    },
+    {
+      "id": "event:epic-holiday-sale-2026",
+      "title": "Epic Holiday Sale 2026",
+      "platform": "Epic Games Store",
+      "sentAt": "2026-12-17T03:57:18.860Z"
     }
   ]
 }
