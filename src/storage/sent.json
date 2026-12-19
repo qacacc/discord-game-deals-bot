@@ -1,34 +1,34 @@
 {
   "sent": [
     {
-      "id": "epic:7b086ec5e2da42aa95a0197c4bea79e2",
-      "title": "PlateUp!",
+      "id": "epic:72467132b3e742c79481a79eaf6c9acc",
+      "title": "1000xRESIST",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-19T09:45:14.829Z"
+      "sentAt": "2026-12-19T16:16:38.352Z"
     },
     {
-      "id": "epic-upcoming:72467132b3e742c79481a79eaf6c9acc",
-      "title": "Mystery Game 4 - Holiday Sale 2026",
+      "id": "epic-upcoming:81a75596086e4f83892d91474be74590",
+      "title": "Mystery Game 5 - Holiday Sale 2026",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-19T09:45:15.576Z"
+      "sentAt": "2026-12-19T16:16:38.813Z"
     },
     {
       "id": "steam:5711280",
       "title": "Vampire Party",
       "platform": "Steam",
-      "sentAt": "2026-12-19T09:45:15.959Z"
+      "sentAt": "2026-12-19T16:16:39.290Z"
     },
     {
       "id": "event:steam-winter-sale-2026",
       "title": "Steam Winter Sale 2026",
       "platform": "Steam",
-      "sentAt": "2026-12-19T09:45:16.329Z"
+      "sentAt": "2026-12-19T16:16:39.714Z"
     },
     {
       "id": "event:epic-holiday-sale-2026",
       "title": "Epic Holiday Sale 2026",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-19T09:45:16.811Z"
+      "sentAt": "2026-12-19T16:16:40.142Z"
     }
   ]
 }
