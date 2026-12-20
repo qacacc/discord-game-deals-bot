@@ -1,34 +1,28 @@
 {
   "sent": [
     {
-      "id": "epic:72467132b3e742c79481a79eaf6c9acc",
-      "title": "1000xRESIST",
+      "id": "epic:81a75596086e4f83892d91474be74590",
+      "title": "Graveyard Keeper",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-20T09:50:07.596Z"
+      "sentAt": "2026-12-20T16:32:10.006Z"
     },
     {
-      "id": "epic-upcoming:81a75596086e4f83892d91474be74590",
-      "title": "Mystery Game 5 - Holiday Sale 2026",
+      "id": "epic-upcoming:74af9838712c44f7a8c3fd70a42b8acb",
+      "title": "Mystery Game 6 - Holiday Sale 2026",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-20T09:50:07.984Z"
-    },
-    {
-      "id": "steam:5711280",
-      "title": "Vampire Party",
-      "platform": "Steam",
-      "sentAt": "2026-12-20T09:50:08.260Z"
+      "sentAt": "2026-12-20T16:32:10.433Z"
     },
     {
       "id": "event:steam-winter-sale-2026",
       "title": "Steam Winter Sale 2026",
       "platform": "Steam",
-      "sentAt": "2026-12-20T09:50:08.661Z"
+      "sentAt": "2026-12-20T16:32:10.825Z"
     },
     {
       "id": "event:epic-holiday-sale-2026",
       "title": "Epic Holiday Sale 2026",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-20T09:50:09.123Z"
+      "sentAt": "2026-12-20T16:32:11.187Z"
     }
   ]
 }
