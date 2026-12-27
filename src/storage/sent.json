@@ -1,28 +1,28 @@
 {
   "sent": [
     {
-      "id": "epic:a8e2ea044b3940f5ac72d4a6b287f3b4",
-      "title": "UNBEATABLE",
+      "id": "epic:c44e9c5a41fd409baca8acb28887ecd8",
+      "title": "Monument Valley 3",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-27T10:50:41.236Z"
+      "sentAt": "2026-12-27T17:38:23.459Z"
     },
     {
-      "id": "epic-upcoming:c44e9c5a41fd409baca8acb28887ecd8",
-      "title": "Mystery Game 12 - Holiday Sale 2026",
+      "id": "epic-upcoming:a531d855e14041518358f2d1f743adde",
+      "title": "Mystery Game 13 - Holiday Sale 2026",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-27T10:50:41.607Z"
+      "sentAt": "2026-12-27T17:38:23.776Z"
     },
     {
       "id": "event:steam-winter-sale-2026",
       "title": "Steam Winter Sale 2026",
       "platform": "Steam",
-      "sentAt": "2026-12-27T10:50:41.983Z"
+      "sentAt": "2026-12-27T17:38:24.266Z"
     },
     {
       "id": "event:epic-holiday-sale-2026",
       "title": "Epic Holiday Sale 2026",
       "platform": "Epic Games Store",
-      "sentAt": "2026-12-27T10:50:42.293Z"
+      "sentAt": "2026-12-27T17:38:25.191Z"
     }
   ]
 }
